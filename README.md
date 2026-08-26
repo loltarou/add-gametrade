@@ -195,7 +195,7 @@ PW: {PW}
 
 ## サポート
 
-不具合報告・ご質問・機能要望は、公式 Discord までお気軽にどうぞ。
+キーの発行は、Discord までお気軽にどうぞ。
 
 ### 💬 https://discord.gg/StP7XCQcAT
 
